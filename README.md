@@ -14,7 +14,7 @@ I'm currently looking for a **Werkstudent** opportunity where I can continue bui
 - 🐍 Mainly working with Python
 - 🗄️ Interested in Backend Systems & Databases
 - 🤖 Interested in Applied AI and Local LLM Systems
-- 🌍 Based in Duisburg, Germany
+
 
 ---
 
@@ -112,11 +112,9 @@ Working with
 
 📧 **Email**
 
-abdallazhran2021@gmail.com
+abdallazahran2021@gmail.com
 
-💼 **LinkedIn**
 
-https://www.linkedin.com/in/abdalla-zahran
 
 🐙 **GitHub**
 
